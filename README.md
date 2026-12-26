@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m raan_j2_rate "{"a_m":7000000,"eccentricity":0.01,"inclination_rad":1.7}"
+py -m raan_j2_rate '{"a_m":7000000,"eccentricity":0.01,"inclination_rad":1.7}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
